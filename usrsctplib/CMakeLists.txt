@@ -130,6 +130,7 @@ list(APPEND usrsctp_netinet_headers
 	netinet/sctp_indata.h
 	netinet/sctp_input.h
 	netinet/sctp_lock_userspace.h
+	netinet/sctp_minmax.h
 	netinet/sctp_os_userspace.h
 	netinet/sctp_os.h
 	netinet/sctp_output.h

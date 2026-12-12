@@ -32,6 +32,7 @@
  * THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#include <netinet/sctp_minmax.h>
 #include <netinet/sctp_os.h>
 #include <netinet/sctp_var.h>
 #include <netinet/sctp_sysctl.h>
@@ -47,10 +48,6 @@
 #include <netinet/sctp_asconf.h>
 #if defined(__FreeBSD__) && !defined(__Userspace__)
 #include <netinet/sctp_kdtrace.h>
-#endif
-
-#if defined(_WIN32) && defined(__MINGW32__)
-#include <minmax.h>
 #endif
 
 #define SHIFT_MPTCP_MULTI_N 40

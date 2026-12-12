@@ -32,6 +32,7 @@
  * THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#include <netinet/sctp_minmax.h>
 #include <netinet/sctp_os.h>
 #include <netinet/sctp_var.h>
 #include <netinet/sctp_sysctl.h>
@@ -56,9 +57,6 @@
 #endif
 #if defined(__FreeBSD__) && !defined(__Userspace__)
 #include <sys/smp.h>
-#endif
-#if defined(_WIN32) && defined(__MINGW32__)
-#include <minmax.h>
 #endif
 
 static void

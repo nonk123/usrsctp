@@ -32,6 +32,7 @@
  * THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#include <netinet/sctp_minmax.h>
 #include <netinet/sctp_os.h>
 #if defined(__FreeBSD__) && !defined(__Userspace__)
 #include <sys/proc.h>
@@ -52,9 +53,6 @@
 #include <netinet/sctp_crc32.h>
 #if defined(__FreeBSD__) && !defined(__Userspace__)
 #include <netinet/sctp_lock_bsd.h>
-#endif
-#if defined(_WIN32) && defined(__MINGW32__)
-#include <minmax.h>
 #endif
 /*
  * NOTES: On the outbound side of things I need to check the sack timer to

@@ -32,6 +32,7 @@
  * THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#include <netinet/sctp_minmax.h>
 #include <netinet/sctp_os.h>
 #include <netinet/sctp_pcb.h>
 #include <netinet/sctputil.h>
@@ -64,9 +65,6 @@
 #ifdef INET6
 #include <netinet/icmp6.h>
 #endif
-#endif
-#if defined(_WIN32) && defined(__MINGW32__)
-#include <minmax.h>
 #endif
 
 #if defined(_WIN32) && !defined(__Userspace__)
